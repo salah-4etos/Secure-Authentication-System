@@ -1,0 +1,20 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Local Database
+instance/
+database.db
+
+# Dynamic QR Codes
+# We ignore the specific images because they are unique to each user's secret
+static/qrcodes/*.png
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
